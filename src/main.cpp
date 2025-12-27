@@ -5,10 +5,12 @@
  * See the LICENCE file for more information.
  */
 
-#include <iostream>
+#include <QApplication>
 
-int main(void) {
-  std::cout << "Hello world" << std::endl;
+int
+main(int argc, char **argv)
+{
+    QApplication app(argc, argv);
 
-  return 0;
+    return app.exec();
 }
